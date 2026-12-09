@@ -1,6 +1,8 @@
 n=input("enter the string:")
-n1=int(str(n)[::-1])
-if n==n1:
+rev=""
+for ch in n:
+    rev=ch+rev
+if rev==n:
     print(n,"is a palindrome")
 else:
-    print(n,"is not palindrome")
+    print(n,"is not a palindrome")
