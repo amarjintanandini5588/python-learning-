@@ -10,7 +10,6 @@ for i in n:
         
     elif i==0:
         zero=zero+1
-        
 print("positive numbers:",pos)
 print("negetive numbers:",neg)
 print("Zero",zero)
