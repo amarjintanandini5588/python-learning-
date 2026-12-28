@@ -8,4 +8,4 @@ for i in range(2,n+1):
             break
     if prime:
         sum=sum+i
-print(sum)
+print(sum)                                                                                                                                                                
